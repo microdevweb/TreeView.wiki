@@ -12,6 +12,7 @@ Vous devez inclure le module dans votre project avant son utilisation
 ## Initialisation ##
 
 #### Create(id,X.i,Y.i,W.i,H.i) 
+> _Création d'un nouvelle arbre, noter bien que vous pouvez créer plusieurs arbres sur la même fenêtre ou sur des fenêtre différentes_ 
 
 >+ **Id** Numéro d'identifiant ou #Pb_Any
 + **X,Y,W,H** position du TreeVieew dans la fenêtre
@@ -22,6 +23,7 @@ Vous devez inclure le module dans votre project avant son utilisation
 ## Ajout d'éléments ##
 
 #### AddItem(idTree,Position,Text$,Image=0,Nivels=0)
+> _Ajout d'un nouvel élément à l'arbre_
 
 >+ **idTree** L'identifiant précédemment renseigné ou récupère avec **Create**
  + **Position** nom utilisé actuellement renseigné `-1` 
@@ -36,13 +38,16 @@ Vous devez inclure le module dans votre project avant son utilisation
 > _Les élément peuvent être personnalisé suivant vos divers besoins, on peut leurs affectés une valeur, un type, désactivé la casse à cocher, désactivé la sélection etc..._ 
 
 #### SetData(idTree,item,type,value)
+> _Fixe une valeur et type de votre choix à un élément 
+
+**Remarque:** _Le type et la valeur seront renvoyé par des procédures callback ou uns fonction spécifique._
 
 >+ **idTree** L'identifiant précédemment renseigné ou récupère avec **Create**
  + **Item** Le numéro d'élément (suivant le nombre d'élément ajouté le première élément commence à 0)
  + **type** Le type d'élément 
     +peut être par exemple une constante ou n'importe quel valeur numérique (Ex: 0 si ne voulez pas utiliser cette fonction)
  + **value** Une valeur numérique de votre choix
- + **Remarque:** _Le type et la valeur seront renvoyé par des procédures callback ou uns fonction spécifique._
+  **Remarque:** _Le type et la valeur seront renvoyé par des procédures callback ou uns fonction spécifique._
 
 #### DisableCheckBox(idTree,item,State.b)
 
@@ -51,3 +56,6 @@ Vous devez inclure le module dans votre project avant son utilisation
  + **State** l'état de la case à cocher (désolé mais inversé par rapport à Pb)
      + #True la case à cocher sera activée
      + #False la case à cocher sera désactivée
+
+#### DisableModeSelect(idTree)
+
