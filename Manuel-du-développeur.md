@@ -38,24 +38,35 @@ Vous devez inclure le module dans votre project avant son utilisation
 > _Les élément peuvent être personnalisé suivant vos divers besoins, on peut leurs affectés une valeur, un type, désactivé la casse à cocher, désactivé la sélection etc..._ 
 
 #### SetData(idTree,item,type,value)
-> _Fixe une valeur et type de votre choix à un élément 
-
-**Remarque:** _Le type et la valeur seront renvoyé par des procédures callback ou uns fonction spécifique._
+> _Fixe une valeur et type de votre choix à un élément_ 
+> _**Remarque:** Le type et la valeur seront renvoyé par des procédures callback ou uns fonction spécifique._
 
 >+ **idTree** L'identifiant précédemment renseigné ou récupère avec **Create**
- + **Item** Le numéro d'élément (suivant le nombre d'élément ajouté le première élément commence à 0)
- + **type** Le type d'élément 
-    +peut être par exemple une constante ou n'importe quel valeur numérique (Ex: 0 si ne voulez pas utiliser cette fonction)
- + **value** Une valeur numérique de votre choix
-  **Remarque:** _Le type et la valeur seront renvoyé par des procédures callback ou uns fonction spécifique._
+ 
+>+ **Item** Le numéro d'élément (suivant le nombre d'élément ajouté le première élément commence à 0)
+>+ **type** Le type d'élément 
+>    + peut être par exemple une constante ou n'importe quel valeur numérique (Ex: 0 si ne voulez pas utiliser cette fonction)
+>+ **value** Une valeur numérique de votre choix
 
 #### DisableCheckBox(idTree,item,State.b)
+> _Active ou désactive la case à cocher devant l'élément_
+
 
 >+ **idTree** L'identifiant précédemment renseigné ou récupère avec **Create**
- + **Item** Le numéro d'élément (suivant le nombre d'élément ajouté le première élément commence à 0)
- + **State** l'état de la case à cocher (désolé mais inversé par rapport à Pb)
+>+ **Item** Le numéro d'élément (suivant le nombre d'élément ajouté le première élément commence à 0)
+>+ **State** l'état de la case à cocher (désolé mais inversé par rapport à Pb)
      + #True la case à cocher sera activée
      + #False la case à cocher sera désactivée
 
 #### DisableModeSelect(idTree)
+> _Désactive la sélection de tous les éléments de l'arbre, cette fonction peut être utile si vous désirez n'utiliser que les cases à cocher_
+
+#### DisableItemSelected(idTree,item,State.b)
+> _Active ou désactive la sélection pour un élément spécifique_
+
+>+ **idTree** L'identifiant précédemment renseigné ou récupère avec **Create**
+>+ **Item** Le numéro d'élément (suivant le nombre d'élément ajouté le première élément commence à 0)
+>+ **State** l'état du mode de sélection (désolé mais inversé par rapport à Pb)
+     + #True la sélection sera activée
+     + #False la sélection sera désactivée
 
