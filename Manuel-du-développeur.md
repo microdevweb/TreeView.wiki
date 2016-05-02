@@ -42,6 +42,12 @@ Vous devez inclure le module dans votre project avant son utilisation
  + **type** Le type d'élément 
     +peut être par exemple une constante ou n'importe quel valeur numérique (Ex: 0 si ne voulez pas utiliser cette fonction)
  + **value** Une valeur numérique de votre choix
- + **Remarque:** Le type et la valeur seront renvoyé par des procédure callback ou un fonction spécifique.
+ + **Remarque:** _Le type et la valeur seront renvoyé par des procédures callback ou uns fonction spécifique._
 
- 
++ **DisableCheckBox**(idTree,item,State.b)
+
+>+ **idTree** L'identifiant précédemment renseigné ou récupère avec **Create**
+ + **Item** Le numéro d'élément (suivant le nombre d'élément ajouté le première élément commence à 0)
+ + **State** l'état de la case à cocher (désolé mais inversé par rapport à Pb)
+   +´#True´ la case à cocher sera activée
+   +´#False´ la case à cocher sera désactivée
