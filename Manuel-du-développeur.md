@@ -11,7 +11,7 @@ Vous devez inclure le module dans votre project avant son utilisation
 
 ## Initialisation ##
 
-##### **Create**(id,X.i,Y.i,W.i,H.i) 
+#### Create(id,X.i,Y.i,W.i,H.i) 
 
 >+ **Id** Numéro d'identifiant ou #Pb_Any
 + **X,Y,W,H** position du TreeVieew dans la fenêtre
@@ -21,7 +21,7 @@ Vous devez inclure le module dans votre project avant son utilisation
 
 ## Ajout d'éléments ##
 
-### **AddItem**(idTree,Position,Text$,Image=0,Nivels=0)
+#### AddItem(idTree,Position,Text$,Image=0,Nivels=0)
 
 >+ **idTree** L'identifiant précédemment renseigné ou récupère avec **Create**
  + **Position** nom utilisé actuellement renseigné `-1` 
@@ -35,7 +35,7 @@ Vous devez inclure le module dans votre project avant son utilisation
 
 > _Les élément peuvent être personnalisé suivant vos divers besoins, on peut leurs affectés une valeur, un type, désactivé la casse à cocher, désactivé la sélection etc..._ 
 
-### **SetData**(idTree,item,type,value)
+#### SetData(idTree,item,type,value)
 
 >+ **idTree** L'identifiant précédemment renseigné ou récupère avec **Create**
  + **Item** Le numéro d'élément (suivant le nombre d'élément ajouté le première élément commence à 0)
@@ -44,7 +44,7 @@ Vous devez inclure le module dans votre project avant son utilisation
  + **value** Une valeur numérique de votre choix
  + **Remarque:** _Le type et la valeur seront renvoyé par des procédures callback ou uns fonction spécifique._
 
-### **DisableCheckBox**(idTree,item,State.b)
+#### DisableCheckBox(idTree,item,State.b)
 
 >+ **idTree** L'identifiant précédemment renseigné ou récupère avec **Create**
  + **Item** Le numéro d'élément (suivant le nombre d'élément ajouté le première élément commence à 0)
