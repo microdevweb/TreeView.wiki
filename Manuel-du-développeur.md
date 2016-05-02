@@ -35,4 +35,13 @@ Vous devez inclure le module dans votre project avant son utilisation
 
 > _Les élément peuvent être personnalisé suivant vos divers besoins, on peut leurs affectés une valeur, un type, désactivé la casse à cocher, désactivé la sélection etc..._ 
 
++ **SetData**(idTree,item,type,value)
+
+>+ **idTree** L'identifiant précédemment renseigné ou récupère avec **Create**
+ + **Item** Le numéro d'élément (suivant le nombre d'élément ajouté le première élément commence à 0)
+ + **type** Le type d'élément 
+    +peut être par exemple une constante ou n'importe quel valeur numérique (Ex: 0 si ne voulez pas utiliser cette fonction)
+ + **value** Une valeur numérique de votre choix
+ + **Remarque:** Le type et la valeur seront renvoyé par des procédure callback ou un fonction spécifique.
+
  
