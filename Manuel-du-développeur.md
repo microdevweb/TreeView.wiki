@@ -33,6 +33,27 @@ Vous devez inclure le module dans votre project avant son utilisation
       `?LabelImage`
  + **Nivels** Le niveau de parenté (Ex:0 pas de Parent) (Ex: 1 fils du parent 0) etc...
 
+## Paramétrage de l'arbre ##
+
+> _L'arbre peut-être personnalisé suivant vos envies, vous pouvez modifié la couleur les icones etc..._
+
+#### SetIconeImage(idTree,IcoEpande,IcoCollapse,IcoCheckOn,IcoCheckOf)
+> _Modifie les icones de l'arbre_
+
+>+ **idTree** L'identifiant précédemment renseigné ou récupère avec **Create**
+>+ **IcoEpande** L'icone quand le noeud est ouvert
+>+ **IcoCollapse** L'icone quand le noeud est fermé
+>+ **IcoCheckOn** L'icone quand la case à cocher est chochée
+>+ **IcoCheckOf** L'icone quand la case à cocher est décochée
+
+#### SetIconSize(idTree,expandSize,checkboxSize,iconeSize)
+> _Modifie la taille des icones de l'arbre_
+
+>+ **idTree** L'identifiant précédemment renseigné ou récupère avec **Create**
+>+ **expandSize** La taille de l'icone quant le noeud est ouvert ou fermé
+>+ **checkboxSize** La taille de l'icone de la case à cocher
+>+ **iconeSize** La taille de l'icone de l'élément
+
 ## Paramétrage des éléments ##
 
 > _Les élément peuvent être personnalisé suivant vos divers besoins, on peut leurs affectés une valeur, un type, désactivé la casse à cocher, désactivé la sélection etc..._ 
