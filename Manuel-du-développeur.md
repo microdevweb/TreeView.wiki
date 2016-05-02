@@ -49,5 +49,5 @@ Vous devez inclure le module dans votre project avant son utilisation
 >+ **idTree** L'identifiant précédemment renseigné ou récupère avec **Create**
  + **Item** Le numéro d'élément (suivant le nombre d'élément ajouté le première élément commence à 0)
  + **State** l'état de la case à cocher (désolé mais inversé par rapport à Pb)
-   +´#True´ la case à cocher sera activée
-   +´#False´ la case à cocher sera désactivée
+   + ´#True´ la case à cocher sera activée
+   + ´#False´ la case à cocher sera désactivée
