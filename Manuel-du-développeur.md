@@ -124,7 +124,7 @@ Vous devez inclure le module dans votre project avant son utilisation
       ?Label
 >+ **size** La taille de l'icone (ex: 32,24,...)
 >+ **callBack** Procédure callback qui sera appelée après un clique gauche sur le bouton
-   + **La procédure doit être renseignée comme suit
+   + **La procédure** doit être renseignée comme suit
      + **Procedure**(Type,Value)
           + **Type** renseigné avec **SetData**
           + **Value** renseigné avec **SetData**
