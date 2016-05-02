@@ -11,7 +11,7 @@ Vous devez inclure le module dans votre project avant son utilisation
 
 ## Initialisation ##
 
- #3 **Create**(id,X.i,Y.i,W.i,H.i) 
+##### **Create**(id,X.i,Y.i,W.i,H.i) 
 
 >+ **Id** Numéro d'identifiant ou #Pb_Any
 + **X,Y,W,H** position du TreeVieew dans la fenêtre
