@@ -54,6 +54,27 @@ Vous devez inclure le module dans votre project avant son utilisation
 >+ **checkboxSize** La taille de l'icone de la case à cocher
 >+ **iconeSize** La taille de l'icone de l'élément
 
+#### SetGeneralSize(idTree,HeightLine,LeftMargin,UpMargin,marginLineH,ItemOffset)
+> _Modifié les tailles générales de l'arbre_
+
+>+ **idTree** L'identifiant précédemment renseigné ou récupère avec **Create**
+>+ **HeightLine** La hauteur de ligne
+>+ **LeftMargin** La marge de gauche
+>+ **UpMargin** La marge du haut
+>+ **marginLineH** La marge de la ligne suppérieur
+>+ **ItemOffset** La taille du retrait des enfants
+>+ **Remarque:** Si vous ne voulez pas modifié une taille spécifique, vous pouvez renseigner #Pb_Ignore
+
+#### SetColor(idTree,BgColor,FgColor,SelectBgColor,SelectFgColor,LineColor)
+> _Modifié les couleurs de l'arbre
+
+>+ **idTree** L'identifiant précédemment renseigné ou récupère avec **Create**
+>+ **BgColor** La couleur de fond
+>+ **FgColor** La couleur des textes
+>+ **SelectBgColor** La couleur de fond quand l'élément est sélectionné
+>+ **SelectFgColor** La couleur de texte quand l'élément est sélectionné
+>+ **LineColor** La couleur des lignes de liaison entre les éléments
+
 ## Paramétrage des éléments ##
 
 > _Les élément peuvent être personnalisé suivant vos divers besoins, on peut leurs affectés une valeur, un type, désactivé la casse à cocher, désactivé la sélection etc..._ 
