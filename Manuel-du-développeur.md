@@ -1,0 +1,38 @@
+# Lexique: #
+
+Le nom des fonctions doit être précédé du nom de module
+
+    Tree::Nom_fonction
+   
+Vous devez inclure le module dans votre project avant son utilisation
+
+
+    XIncludeFile "Tree.pbi"
+
+## Initialisation ##
+
++ **Create**(id,X.i,Y.i,W.i,H.i)
+
+>+ **Id** Numéro d'identifiant ou #Pb_Any
++ **X,Y,W,H** position du TreeVieew dans la fenêtre
++ **VALEUR DE RETOUR** 
+  + L’identifiant du nouvelle arbre
+  + `-1` en cas d'échec 
+
+## Ajout d'éléments ##
+
++ **AddItem**(idTree,Position,Text$,Image=0,Nivels=0)
+
+>+ **idTree** L'identifiant précédemment renseigné ou récupère avec **Create**
+ + **Position** nom utilisé actuellement renseigné `-1` 
+ + **Text$** le texte du noeud
+ + **Image** l'adresse d'un image qui servira d'icone ou 0 si pas d'icone
+    + Remarque: _L'image doit être précédemment chargé avec **IncludeBinary** elle passée à la procédure comme suit_         
+      `?LabelImage`
+ + **Nivels** Le niveau de parenté (Ex:0 pas de Parent) (Ex: 1 fils du parent 0) etc...
+
+## Paramétrage des éléments ##
+
+> _Les élément peuvent être personnalisé suivant vos divers besoins, on peut leurs affectés une valeur, un type, désactivé la casse à cocher, désactivé la sélection etc..._ 
+
+ 
