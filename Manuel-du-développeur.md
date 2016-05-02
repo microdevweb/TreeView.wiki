@@ -115,7 +115,7 @@ Vous devez inclure le module dans votre project avant son utilisation
 ## Ajout de boutons de contrôle
 
 #### AddItemButton(idTree,item,icone,size,*callBack,HelpMsg.s="")
-> _Ajouter un boutons de contrôle_
+> _Ajouter un bouton de contrôle_
 
 >+ **idTree** L'identifiant précédemment renseigné ou récupère avec **Create**
 >+ **Item** Le numéro d'élément (suivant le nombre d'élément ajouté le première élément commence à 0)
@@ -129,3 +129,19 @@ Vous devez inclure le module dans votre project avant son utilisation
           + **Type** renseigné avec **SetData**
           + **Value** renseigné avec **SetData**
 >+ **HelpMsg** Message d'aide qui sera affiché au survol du bouton, pas d'aide si vide.
+
+#### **ChangeBtItem**(idTree,item,button,icone,size,*callBack)
+>_Modifier l'icone et la procédure callback d'un bouton_
+
+>+ **idTree** L'identifiant précédemment renseigné ou récupère avec **Create**
+>+ **Item** Le numéro d'élément (suivant le nombre d'élément ajouté le première élément commence à 0)
+>+ **button** Suivant le nombre de boutons ajouté à l'élément (le premier bouton commence à 0)
+>+ **icone** Un icone qui représentera le bouton.
+     + L'icone doit être précédemment chargé avec IncludeBinary, il est passé avec son label comme suit
+      ?Label
+>+ **size** La taille de l'icone (ex: 32,24,...)
+>+ **callBack** Procédure callback qui sera appelée après un clique gauche sur le bouton
+   + **La procédure** doit être renseignée comme suit
+     + **Procedure**(Type,Value)
+          + **Type** renseigné avec **SetData**
+          + **Value** renseigné avec **SetData**
